@@ -30,6 +30,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [🔗 **Kinnect**](https://github.com/M-shahzaib-khan/Kinnect) | Social networking Android app: Firebase auth, profiles, unique usernames, live presence, 23 designed screens *(team project with [Muhammad Umer Abbas](https://github.com/aum1618))* | Kotlin · Firebase · Android |
 | [🧠 **QuizGen AI**](https://github.com/M-shahzaib-khan/AI_PROJECT_QUIZ-GENERATION) | Reading-comprehension quiz generator on the RACE dataset: answer verification, distractors and hints *(team project with [Umar Hussain](https://github.com/Umar-Hussain))* | Python · scikit-learn · NLP · Streamlit |
 | [⚔️ **Chrono-Rift**](https://github.com/M-shahzaib-khan/Chrono-Rift) | Multi-process arena battler using POSIX shared memory, semaphores and signals | C++17 · SFML · Docker |
 | [🔍 **TraceIT**](https://github.com/M-shahzaib-khan/Lost_And_Found_Management_System) | Lost & Found system with automatic item matching | Java · JavaFX · MySQL |
@@ -42,7 +43,7 @@
 - 🤖 Machine learning and NLP
 - 🧠 Operating systems and low-level programming
 - 🏗️ Clean, layered application architecture (UI → service → data)
-- 📱 Mobile development with Kotlin
+- 📱 Android development with Kotlin and Firebase
 - 🌱 Getting better at algorithms and software design
 
 ## 📊 GitHub stats
