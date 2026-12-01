@@ -18,6 +18,8 @@
 ![Assembly](https://img.shields.io/badge/x86_Assembly-6E4C13?style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -28,6 +30,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [🧠 **QuizGen AI**](https://github.com/M-shahzaib-khan/AI_PROJECT_QUIZ-GENERATION) | Reading-comprehension quiz generator on the RACE dataset: answer verification, distractors and hints *(team project with [Umar Hussain](https://github.com/Umar-Hussain))* | Python · scikit-learn · NLP · Streamlit |
 | [⚔️ **Chrono-Rift**](https://github.com/M-shahzaib-khan/Chrono-Rift) | Multi-process arena battler using POSIX shared memory, semaphores and signals | C++17 · SFML · Docker |
 | [🔍 **TraceIT**](https://github.com/M-shahzaib-khan/Lost_And_Found_Management_System) | Lost & Found system with automatic item matching | Java · JavaFX · MySQL |
 | [🎓 **ClubConnectFX**](https://github.com/M-shahzaib-khan/ClubConnectFX) | Club & event management with 3 user roles and event waitlists | Java · JavaFX · MySQL |
@@ -36,6 +39,7 @@
 | [🔤 **TextUtils**](https://github.com/M-shahzaib-khan/TextUtils-React) | Text transformation tool with dark mode | React · Bootstrap |
 
 ## 🎯 What I'm focused on
+- 🤖 Machine learning and NLP
 - 🧠 Operating systems and low-level programming
 - 🏗️ Clean, layered application architecture (UI → service → data)
 - 📱 Mobile development with Kotlin
